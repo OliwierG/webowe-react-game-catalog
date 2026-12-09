@@ -7,7 +7,7 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "/images/placeholder.svg",
+    image: "/images/witcher-3.jpg",
     rating: "93/100",
   },
   {
@@ -18,7 +18,7 @@ export const games = [
     year: 2011,
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
-    image: "/images/placeholder.svg",
+    image: "/images/portal-2.jpg",
     rating: "95/100",
   },
     {
@@ -29,7 +29,7 @@ export const games = [
     year: 2020,
     description:
       "Przygodowa gra akcji z perspektywy pierwszej osoby osadzona w futurystycznym megalopolis Night City.",
-    image: "/images/placeholder.svg",
+    image: "/images/cyberpunk-2077.jpg",
     rating: "86/100",
   },
     {
@@ -40,7 +40,7 @@ export const games = [
     year: 2023,
     description:
       "Drużynowa gra RPG z turowym systemem walki osadzona w uniwersum Dungeons & Dragons.",
-    image: "/images/placeholder.svg",
+    image: "/images/baludrs.jpg",
     rating: "96/100",
   },
     {
@@ -51,7 +51,7 @@ export const games = [
     year: 2022,
     description:
       "Wymagająca gra akcji typu soulslike w rozległym otwartym świecie.",
-    image: "/images/placeholder.svg",
+    image: "/images/elden-ring.jpg",
     rating: "94/100",
   },
     {
@@ -62,7 +62,7 @@ export const games = [
     year: 2019,
     description:
       "Epicka opowieść o losach Arthura Morgana i gangu van der Lindego.",
-    image: "/images/placeholder.svg",
+    image: "/images/red-ded.jpg",
     rating: "93/100",
   },
     {
@@ -73,7 +73,7 @@ export const games = [
     year: 2017,
     description:
       "Dwuwymiarowa, ręcznie rysowana gra zręcznościowo-przygodowa.",
-    image: "/images/placeholder.svg",
+    image: "/images/hollow-knight.jpg",
     rating: "97/100",
   },
     {
@@ -84,7 +84,7 @@ export const games = [
     year: 2016,
     description:
       "Relaksujący symulator życia na wsi, w którym odbudowujesz odziedziczoną farmę.",
-    image: "/images/placeholder.svg",
+    image: "/images/stardew.jpg",
     rating: "98/100",
   },
       {
@@ -95,7 +95,7 @@ export const games = [
     year: 2020,
     description:
       "Dynamiczna gra akcji osadzona w mitologii greckiej, w której jako Zagreus, syn Hadesa.",
-    image: "/images/placeholder.svg",
+    image: "/images/hades.jpg",
     rating: "97/100",
   },
       {
@@ -106,7 +106,7 @@ export const games = [
     year: 2015,
     description:
       "Gra akcji w otwartym świecie osadzona w fikcyjnym stanie San Andreas.",
-    image: "/images/placeholder.svg",
+    image: "/images/gta-5.jpg",
     rating: "87/100",
   },
 

@@ -8,6 +8,7 @@ export const games = [
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
     image: "/images/placeholder.svg",
+    rating: "5/5",
   },
   {
     id: 2,
@@ -18,6 +19,7 @@ export const games = [
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
     image: "/images/placeholder.svg",
+    rating: "5/5",
   },
   // TODO: dodać kolejne gry (minimum 10) w takiej samej strukturze
 ];

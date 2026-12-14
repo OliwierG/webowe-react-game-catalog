@@ -1,6 +1,19 @@
+*{
+  font-family: 'Times New Roman';
+  background-color: LightPink;
+}
+.card-body {
+  background-color: azure;
+}
+.card-title {
+  background-color: azure;
+}
 .app-title {
   margin: 24px 0;
   text-align: center;
+  color: hotpink;
+ 
 }
-
-/* TODO: dodać style pozostałych klas (lista w README.md) */
+.btn-primary{
+  background-color: LightCoral;
+}

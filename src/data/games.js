@@ -9,6 +9,7 @@ export const games = [
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
     image: "/images/witcher-3.jpg",
     rating: "93/100",
+
   },
   {
     id: 2,

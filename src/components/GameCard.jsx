@@ -1,11 +1,25 @@
+import {useRef} from 'react'
+
 function GameCard({ game }) {
   // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
+  const szczegoly = useRef(null)
+
+
+
+  function wyswietlSzczegoly() {
+    szczegoly.current.innerHTML = "jak to dziala"
+  }
+  
 
   return (
     <div className="card game-card">
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
-        <button className="btn btn-primary">Szczegóły</button>
+        <p>{game.price}zł</p>
+        <img src={game.image} alt="placeholder" />
+        <button className="btn btn-primary" onClick={wyswietlSzczegoly}>Szczegóły</button>
+        <p ref={szczegoly}>test</p>
+        
       </div>
     </div>
   );

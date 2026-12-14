@@ -7,6 +7,13 @@ function GameCatalog({ games }) {
   // TODO: wyfiltrować gry po tytule (filter)
   // TODO: wyświetlić wszystkie gry zamiast jednej (map)
 
+  function karta() {
+    for(i = 0; i <= games.length; i++){
+      var num_card = i
+    }
+    return num_card
+  }
+
   return (
     <div className="game-catalog">
       <SearchBar />

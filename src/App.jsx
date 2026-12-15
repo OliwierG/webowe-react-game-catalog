@@ -13,14 +13,6 @@ function App() {
 
       <GameCatalog games={games} />
 
-
-      {games.map(game => (
-        <li key={game.id}>
-          {game.title} {game.year}
-        </li>
-      ))}
-
-
     </div>
   );
 }

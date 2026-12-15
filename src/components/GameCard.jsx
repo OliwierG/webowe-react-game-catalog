@@ -7,19 +7,23 @@ function GameCard({ game }) {
 
 
   function wyswietlSzczegoly() {
-    szczegoly.current.innerHTML = "jak to dziala"
+    szczegoly.current.innerHTML = 
+    "Gatunek: " + game.genre + "</br>" + 
+    "Rok wydania: " + game.year + "</br>" + 
+    "Ocena: " + game.rating
   }
-  
+
 
   return (
     <div className="card game-card">
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
         <p>{game.price}zł</p>
+        <p>{game.description}</p>
         <img src={game.image} alt="placeholder" />
         <button className="btn btn-primary" onClick={wyswietlSzczegoly}>Szczegóły</button>
         <p ref={szczegoly}>test</p>
-        
+
       </div>
     </div>
   );

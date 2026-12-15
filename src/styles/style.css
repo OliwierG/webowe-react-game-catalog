@@ -1,6 +1,66 @@
-.app-title {
-  margin: 24px 0;
-  text-align: center;
-}
 
-/* TODO: dodać style pozostałych klas (lista w README.md) */
+* {
+  font-family: 'Times New Roman';
+}
+body {
+    background-color: #e8e8f0;
+}
+.app-title{
+    text-align: center;
+    color: white;
+    margin: 10px;
+    transition: 0.3s;
+}
+.app-header {
+    background-color: #292943;
+  padding: 20px;
+    border-bottom: 4px solid #7777cc;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 25px;
+}
+.app-title:hover {
+    color: #aaaaff;
+}
+.search-bar{
+    margin-bottom: 20px;
+}
+.search-input {
+    padding: 10px;
+    border: 2px solid #7777aa;
+    border-radius: 6px;
+}
+.search-input:focus{
+    border-color: #4444aa;
+    box-shadow: 0 0 6px #7777cc;
+    outline: none;
+}
+.game-catalog {
+    padding: 15px;
+}
+.game-list{
+    margin-top: 15px;
+}
+.game-card {
+    background-color: white;
+    border: 2px solid #ccccdd;
+   border-radius: 8px;
+     margin-bottom: 20px;
+    transition: 0.3s;
+}
+.game-card:hover{
+     transform: translateY(-5px);
+    border-color: #7777cc;
+    box-shadow: 0 5px 12px rgba(50,50,100,0.2);
+}
+.game-card .card-body {
+    background-color: white;
+    padding: 15px;
+}
+.game-card-title{
+    color: #292943;
+     font-size: 22px;
+    font-weight: bold;
+}
+.game-card:hover .game-card-title {
+    color: #5555aa;
+}

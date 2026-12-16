@@ -14,14 +14,18 @@ function GameCatalog({ games }) {
   var searchText = ""
   var filtr = []
   function onSearchChange(searchText) {
-    filtr = games.filter(game =>
-      game.title.includes(SEARCH_TEXT)
-    );
+    //filtr = games.filter(game =>
+    //  game.title.includes(SEARCH_TEXT)
+    //);
 
     setSEARCH_TEXT(searchText)
     console.log("Przekazuje: " + SEARCH_TEXT)
     console.log("filtr: " + filtr)
   }
+
+  filtr = games.filter(game =>
+      game.title.includes(SEARCH_TEXT)
+    );
 
 
   return (
@@ -31,10 +35,10 @@ function GameCatalog({ games }) {
           <h2>Gry</h2>
 
             {filtr.map(game => (
-            <div key={game.id}>
-              <GameCard game={game}/>
-            </div>
-    ))}
+              <div key={game.id}>
+                <GameCard game={game}/>
+              </div>
+            ))}
 
 
             {games.map(game => (

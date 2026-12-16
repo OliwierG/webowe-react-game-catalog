@@ -2,11 +2,10 @@ import {useRef} from 'react'
 import GameCard from "./GameCard.jsx";
 
 function SearchBar({ searchText, onSearchChange }) {
-  const searchBarRef = useRef(null)
-
-  function onSearchChange() {
-    console.log("Value: " + searchBarRef.current.value)
-  }
+  const searchBarRef = useRef("")
+  
+  var wartoscFiltra = searchBarRef.current.value
+  console.log("Value: " + wartoscFiltra)
 
   return (
     <div className="search-bar mb-4">
@@ -16,7 +15,7 @@ function SearchBar({ searchText, onSearchChange }) {
         className="form-control search-input"
         placeholder="Szukaj gry po tytule"
         value={searchText}
-        onChange={onSearchChange}
+        onChange={(e) => onSearchChange(e.target.value)}
       />
     </div>
   );

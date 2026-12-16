@@ -9,28 +9,34 @@ function GameCatalog({ games }) {
   // TODO: wyświetlić wszystkie gry zamiast jednej (map)
 
   const [stan, setStan] = useState(null)
+  const [SEARCH_TEXT, setSEARCH_TEXT] = useState("")
 
+  var searchText = ""
+  var filtr = []
+  function onSearchChange(searchText) {
+    filtr = games.filter(game =>
+      game.title.includes(SEARCH_TEXT)
+    );
 
-{/*filtr tylko na tytul Hades
-  const filtr = games.filter(game =>
-    game.title === 'Hades'
-  );
-*/}
+    setSEARCH_TEXT(searchText)
+    console.log("Przekazuje: " + SEARCH_TEXT)
+    console.log("filtr: " + filtr)
+  }
+
 
   return (
     <div className="game-catalog">
-      <SearchBar />
+      <SearchBar searchText={SEARCH_TEXT} onSearchChange={onSearchChange} />
       <div className="row game-list">
         <div className="col-12 col-md-6 col-lg-4">
           <h2>Gry</h2>
 
-{/*test na wyswietlanie filtra
             {filtr.map(game => (
-              <div key={game.id}>
-                <GameCard game={game}/>
-              </div>
-            ))}
-*/}
+            <div key={game.id}>
+              <GameCard game={game}/>
+            </div>
+    ))}
+
 
             {games.map(game => (
               <div key={game.id}>

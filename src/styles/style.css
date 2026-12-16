@@ -64,3 +64,6 @@ body {
 .game-card:hover .game-card-title {
     color: #5555aa;
 }
+.szczegoly{
+    text-align: center;
+}

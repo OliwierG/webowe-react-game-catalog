@@ -21,7 +21,6 @@ function GameCatalog({ games }) {
     <div className="game-catalog">
       <SearchBar />
       <div className="row game-list">
-        <div className="col-12 col-md-6 col-lg-4">
           <h2>Gry</h2>
 
 {/*test na wyswietlanie filtra
@@ -33,12 +32,11 @@ function GameCatalog({ games }) {
 */}
 
             {games.map(game => (
-              <div key={game.id}>
+              <div key={game.id} className="col-12 col-md-6 col-lg-4">
                 <GameCard game={game}/>
               </div>
             ))}
 
-        </div>
       </div>
     </div>
   );

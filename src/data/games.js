@@ -41,7 +41,7 @@ export const games = [
     year: 2023,
     description:
       "Drużynowa gra RPG z turowym systemem walki osadzona w uniwersum Dungeons & Dragons.",
-    image: "/images/baludrs.jpg",
+    image: "/images/baldurs.jpg",
     rating: "96/100",
   },
     {

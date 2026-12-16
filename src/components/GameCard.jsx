@@ -7,10 +7,14 @@ function GameCard({ game }) {
 
 
   function wyswietlSzczegoly() {
-    szczegoly.current.innerHTML = 
-    "Gatunek: " + game.genre + "</br>" + 
-    "Rok wydania: " + game.year + "</br>" + 
-    "Ocena: " + game.rating
+    if(szczegoly.current.innerHTML == ""){
+      szczegoly.current.innerHTML = 
+      "Gatunek: " + game.genre + "</br>" + 
+      "Rok wydania: " + game.year + "</br>" + 
+      "Ocena: " + game.rating
+    }else{
+      szczegoly.current.innerHTML = ""
+    }
   }
 
 
@@ -20,10 +24,15 @@ function GameCard({ game }) {
         <h5 className="card-title game-card-title">{game.title}</h5>
         <p>{game.price}zł</p>
         <p>{game.description}</p>
-        <img src={game.image} alt="placeholder" />
-        <button className="btn btn-primary" onClick={wyswietlSzczegoly}>Szczegóły</button>
-        <p ref={szczegoly}>test</p>
-
+        <div className = "row">
+          <div className = "col-6">
+            <img src={game.image} alt="placeholder"  width = "150" height = "200"/>
+          </div>
+          <div className = "col-6 szczegoly">
+            <button className="btn btn-primary" onClick={wyswietlSzczegoly}>Szczegóły</button>
+            <p ref={szczegoly} margin = "20"></p>
+          </div>
+        </div>
       </div>
     </div>
   );
